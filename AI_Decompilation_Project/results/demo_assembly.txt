@@ -1,0 +1,4 @@
+cmp    esi,edi
+mov    eax,edi
+cmovge eax,esi
+ret

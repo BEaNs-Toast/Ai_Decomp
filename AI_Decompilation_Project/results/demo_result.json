@@ -1,0 +1,10 @@
+{
+  "demo_label": "maximum",
+  "predicted_label": "maximum",
+  "model_top_class_score": 0.6968,
+  "optimization": "O1",
+  "tests": 107,
+  "passed": 107,
+  "failures": [],
+  "note": "Model score is uncalibrated and is NOT a correctness guarantee."
+}
